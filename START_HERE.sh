@@ -1,0 +1,20 @@
+#!/bin/bash
+# Quick Start Guide for Git Bash
+
+echo "=========================================="
+echo "  Wirestorm Renewals - Git Bash Setup"
+echo "=========================================="
+echo ""
+echo "✅ Created shell scripts for Git Bash:"
+echo "   - start_server.sh  (Start the web server)"
+echo "   - run_sync_test.sh (Test portal sync)"
+echo ""
+echo "📋 TO START THE SERVER:"
+echo "   bash start_server.sh"
+echo ""
+echo "📋 TO TEST THE SYNC:"
+echo "   bash run_sync_test.sh"
+echo ""
+echo "🌐 After server starts, open browser to:"
+echo "   http://localhost:8000/frontend/"
+echo ""

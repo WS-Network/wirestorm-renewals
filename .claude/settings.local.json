@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip:*)",
+      "Bash(.venvScriptspython.exe scripts/export_active_to_excel.py)",
+      "Bash(\".venv/Scripts/python.exe\" scripts/export_active_to_excel.py)",
+      "Bash(python:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
